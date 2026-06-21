@@ -6,7 +6,7 @@ Detailed binary format specification for IJ2 `.xxx` files. Struct layouts verifi
 
 | Offset | Size | Field | Value |
 |--------|------|-------|-------|
-| 0x00 | 4 | Tag | 0x9E2A83C1 |
+| 0x00 | 4 | Magic | 0x9E2A83C1 |
 | 0x04 | 2+2 | FileVersion + LicenseeVersion | 732 + 157 |
 | 0x08 | 4 | TotalHeaderSize | varies |
 | 0x0C | 4 | MidwayTeamFourCC | "DCF2" |
